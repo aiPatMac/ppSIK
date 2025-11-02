@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Optional: ignore output artifacts (uncomment if you want)
+# output_files/
