@@ -1,0 +1,5 @@
+Title: Machine Learning in Cryptography
+
+The combination of ML and cryptography enables secure, adaptive systems.
+Neural networks can detect anomalies in encrypted traffic, 
+while encryption preserves privacy in model training.

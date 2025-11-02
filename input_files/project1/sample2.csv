@@ -1,0 +1,9 @@
+id,name,value,category,date,status,notes
+1,alpha,100,A,2025-10-01,active,baseline measurement
+2,beta,105,B,2025-10-03,inactive,slight anomaly detected
+3,gamma,98,A,2025-10-04,active,
+4,delta,110,C,2025-10-02,active,peak value observed
+5,epsilon,102,B,2025-10-05,pending,requires verification
+6,zeta,,C,2025-10-06,inactive,missing value for "value"
+7,eta,95,A,,active,missing date
+8,theta,115,B,2025-10-07,active,record confirmed

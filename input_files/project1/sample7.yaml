@@ -1,0 +1,11 @@
+model:
+  name: SecureNet
+  type: CNN
+  encryption:
+    algorithm: RSA
+    key_size: 2048
+    mode: OAEP
+  training:
+    epochs: 50
+    optimizer: Adam
+    learning_rate: 0.001

@@ -1,0 +1,12 @@
+{
+  "total_samples": 2518,
+  "group_counts": {
+    "ecb_demo": 500,
+    "high_entropy": 1518,
+    "plaintext": 500
+  },
+  "auc_lr": 1.0,
+  "auc_rf": 1.0,
+  "tpr_at_1pct_fpr_lr": 1.0,
+  "tpr_at_1pct_fpr_rf": 1.0
+}

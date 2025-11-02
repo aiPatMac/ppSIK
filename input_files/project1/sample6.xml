@@ -1,0 +1,7 @@
+<CryptoModel>
+    <Name>NeuralCrypt</Name>
+    <Type>Deep Learning</Type>
+    <Layers>12</Layers>
+    <LossFunction>CrossEntropy</LossFunction>
+    <Purpose>Encrypt message embeddings using neural weights</Purpose>
+</CryptoModel>

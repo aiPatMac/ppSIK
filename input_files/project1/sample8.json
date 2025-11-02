@@ -1,0 +1,7 @@
+{
+  "algorithm": "AES-256",
+  "mode": "GCM",
+  "key_length": 256,
+  "description": "Symmetric encryption widely used in modern secure systems.",
+  "used_in": ["SSL/TLS", "VPN", "Disk Encryption"]
+}
